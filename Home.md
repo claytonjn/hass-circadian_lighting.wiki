@@ -1,1 +1,1 @@
-Welcome to the hass-circadian_lighting wiki! Here you will find answers to Frequently Asked Questions, additional installation instructions, advanced configuration information, and guides for adding additional functionality. 
+Welcome to the hass-circadian_lighting wiki! Here you will find answers to [Frequently Asked Questions](https://github.com/claytonjn/hass-circadian_lighting/wiki/Frequently-Asked-Questions), additional installation instructions, advanced configuration information, and guides for adding additional functionality. 
