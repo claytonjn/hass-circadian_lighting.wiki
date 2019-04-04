@@ -1,0 +1,1 @@
+Welcome to the hass-circadian_lighting wiki! Here you will find answers to Frequently Asked Questions, additional installation instructions, advanced configuration information, and guides for adding additional functionality. 
