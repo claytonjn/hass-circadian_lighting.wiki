@@ -11,7 +11,6 @@ _Note: all variables listed below are optional_
 |**sunset_time**|Time for sunset.|Time (HH:MM:SS)|None (use actual sunset at location)|
 |**latitude**|Latitude used to determine sunrise/sunset.|Float (-90-90)|None (use homeassistant value)|
 |**longitude**|Longitude used to determine sunrise/sunset.|Float (-90-90)|None (use homeassistant value)|
-|**time_zone**|Time zone used to determine sunrise/sunset.|[time_zone](https://github.com/ledge74/HelloHue.bundle/blob/master/Contents/Libraries/Shared/astral.py#L93)|None (use homeassistant value)|
 |**elevation**|Elevation used to determine sunrise/sunset.|Float|None (use homeassistant value)|
 |**interval**|Frequency at which the lights should be updated (in seconds).|Positive integer|900 (seconds - 15 minutes)|
 |**transition**|Transition time for the light changes (high values may not be supported by all light models).|Float (0-6553)|900 (seconds - 15 minutes)|
