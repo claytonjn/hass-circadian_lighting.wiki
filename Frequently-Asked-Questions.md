@@ -1,5 +1,5 @@
-* [How is Circadian Lighting different than the built-in Flux component, or the many other solutions posted on the forums?](https://github.com/claytonjn/hass-circadian_lighting/wiki/Frequently-Asked-Questions/_edit#q-how-is-circadian-lighting-different-than-the-built-in-flux-component-or-the-many-other-solutions-posted-on-the-forums)
-* [Why can't I turn off my light(s) after configuring them with Circadian Lighting?](https://github.com/claytonjn/hass-circadian_lighting/wiki/Frequently-Asked-Questions/_edit#q-why-cant-i-turn-off-my-lights-after-configuring-them-with-circadian-lighting)
+* [How is Circadian Lighting different than the built-in Flux component, or the many other solutions posted on the forums?](https://github.com/claytonjn/hass-circadian_lighting/wiki/Frequently-Asked-Questions#q-how-is-circadian-lighting-different-than-the-built-in-flux-component-or-the-many-other-solutions-posted-on-the-forums)
+* [Why can't I turn off my light(s) after configuring them with Circadian Lighting?](https://github.com/claytonjn/hass-circadian_lighting/wiki/Frequently-Asked-Questions#q-why-cant-i-turn-off-my-lights-after-configuring-them-with-circadian-lighting)
 
 ***
 
