@@ -14,6 +14,8 @@ All of the files in the `circadian_lighting` folder must be placed under `config
 * [config/custom_components/circadian_lighting/\_\_init__.py](https://raw.githubusercontent.com/claytonjn/hass-circadian_lighting/master/custom_components/circadian_lighting/__init__.py)
 * [config/custom_components/circadian_lighting/sensor.py](https://raw.githubusercontent.com/claytonjn/hass-circadian_lighting/master/custom_components/circadian_lighting/sensor.py)
 * [config/custom_components/circadian_lighting/switch.py](https://raw.githubusercontent.com/claytonjn/hass-circadian_lighting/master/custom_components/circadian_lighting/switch.py)
+* [config/custom_components/circadian_lighting/manifest.json](https://raw.githubusercontent.com/claytonjn/hass-circadian_lighting/master/custom_components/circadian_lighting/manifest.json)
+* [config/custom_components/circadian_lighting/services.yaml](https://raw.githubusercontent.com/claytonjn/hass-circadian_lighting/master/custom_components/circadian_lighting/services.yaml)
 
 _**NOTE: After installing the files, you still need to enable Circadian Lighting in your configuration by following the instructions [here](https://github.com/claytonjn/hass-circadian_lighting#basic-installationconfiguration-instructions).**_
 
