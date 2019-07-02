@@ -2,6 +2,7 @@
 ### Automatic Installation
 #### HACS
 The easiest way to install Circadian Lighting is by using [HACS](https://custom-components.github.io/hacs/). Once you have HACS setup you can simply search for and install Circadian Lighting under STORE.
+
 _**NOTE: HACS will install the files, but you still need to enable Circadian Lighting in your configuration by following the instructions [here](https://github.com/claytonjn/hass-circadian_lighting#basic-installationconfiguration-instructions).**_
 
 #### Custom Updater
