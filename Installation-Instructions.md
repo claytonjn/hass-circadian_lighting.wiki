@@ -1,7 +1,7 @@
 ## Installation
 ### Automatic Installation
 #### HACS
-The easiest way to install Circadian Lighting is by using [HACS](https://custom-components.github.io/hacs/). Once you have HACS setup you must add this repository (`https://github.com/claytonjn/hass-circadian_lighting`) under SETTINGS, with type `Integration`. Then you can simply search for and install Circadian Lighting under STORE.
+The easiest way to install Circadian Lighting is by using [HACS](https://custom-components.github.io/hacs/). Once you have HACS setup you can simply search for and install Circadian Lighting under STORE.
 
 #### Custom Updater
 Another option for automatic installation is [Custom Updater](https://github.com/custom-components/custom_updater). Once you have Custom Updater setup, simply go to the `dev-service` page (<img alt="dev-services" src="https://www.home-assistant.io/images/screenshots/developer-tool-services-icon.png" height="40" width="40">) and call the `custom_updater.install` service with this service data:
