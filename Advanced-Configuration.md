@@ -34,3 +34,4 @@ _Note: all variables listed below are optional, but **one of ```lights_ct```, ``
 |**sleep_brightness**|Brightness to set when in "sleep" mode.|Integer (1-100)|None|
 |**disable_entity**|entity_id to use to disable this switch.|entity_id|None|
 |**disable_state**|State that disable entity must be in to disable this switch.|String|None|
+|**initial_transition**|Transition time for the light changes when the light or Circadian Lighting switch is first turned on or sleep state is changed (high values may not be supported by all light models).|Float (0-6553)|1 (second)|
