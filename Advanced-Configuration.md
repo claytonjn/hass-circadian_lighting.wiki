@@ -10,7 +10,7 @@ _Note: all variables listed below are optional_
 |**sunrise_time**|Time for sunrise.|Time (HH:MM:SS)|None (use actual sunrise at location)|
 |**sunset_time**|Time for sunset.|Time (HH:MM:SS)|None (use actual sunset at location)|
 |**latitude**|Latitude used to determine sunrise/sunset.|Float (-90-90)|None (use homeassistant value)|
-|**longitude**|Longitude used to determine sunrise/sunset.|Float (-90-90)|None (use homeassistant value)|
+|**longitude**|Longitude used to determine sunrise/sunset.|Float (-180-180)|None (use homeassistant value)|
 |**elevation**|Elevation used to determine sunrise/sunset.|Float|None (use homeassistant value)|
 |**interval**|Frequency at which the lights should be updated (in seconds).|Positive integer|300 (seconds - 5 minutes)|
 |**transition**|Transition time for the light changes (high values may not be supported by all light models).|Float (0-6553)|60 (seconds - 1 minute)|
